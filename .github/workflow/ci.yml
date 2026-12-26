@@ -1,0 +1,33 @@
+name: ShopFlow CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+          dotnet-quality: 'ga' # Change to 'preview' if using a preview SDK
+
+      - name: Restore dependencies
+        run: dotnet restore
+
+      - name: Build solution (Release)
+        run: dotnet build --no-restore -c Release
+
+      - name: Run Unit & Testcontainers Integration Tests
+        run: dotnet test --no-build -c Release --verbosity normal
+
+      - name: Verify Catalog.API Docker image build
+        run: docker build -f src/Catalog.API/Dockerfile -t shopflow-catalog:ci .

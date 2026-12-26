@@ -1,0 +1,12 @@
+/Users/paul/coding/ShopFlow/src/ShopFlow.Contracts/bin/Debug/net11.0/ShopFlow.Contracts.deps.json
+/Users/paul/coding/ShopFlow/src/ShopFlow.Contracts/bin/Debug/net11.0/ShopFlow.Contracts.dll
+/Users/paul/coding/ShopFlow/src/ShopFlow.Contracts/bin/Debug/net11.0/ShopFlow.Contracts.pdb
+/Users/paul/coding/ShopFlow/src/ShopFlow.Contracts/obj/Debug/net11.0/ShopFlow.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/Users/paul/coding/ShopFlow/src/ShopFlow.Contracts/obj/Debug/net11.0/ShopFlow.Contracts.AssemblyInfoInputs.cache
+/Users/paul/coding/ShopFlow/src/ShopFlow.Contracts/obj/Debug/net11.0/ShopFlow.Contracts.AssemblyInfo.cs
+/Users/paul/coding/ShopFlow/src/ShopFlow.Contracts/obj/Debug/net11.0/ShopFlow.Contracts.csproj.CoreCompileInputs.cache
+/Users/paul/coding/ShopFlow/src/ShopFlow.Contracts/obj/Debug/net11.0/ShopFlow.Contracts.dll
+/Users/paul/coding/ShopFlow/src/ShopFlow.Contracts/obj/Debug/net11.0/refint/ShopFlow.Contracts.dll
+/Users/paul/coding/ShopFlow/src/ShopFlow.Contracts/obj/Debug/net11.0/ShopFlow.Contracts.pdb
+/Users/paul/coding/ShopFlow/src/ShopFlow.Contracts/obj/Debug/net11.0/ref/ShopFlow.Contracts.dll
+/Users/paul/coding/ShopFlow/src/ShopFlow.Contracts/obj/Debug/net11.0/ShopFlow.9DCB52F6.Up2Date

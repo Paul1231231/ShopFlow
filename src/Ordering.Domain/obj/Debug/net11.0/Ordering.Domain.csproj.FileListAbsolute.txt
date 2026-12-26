@@ -1,0 +1,12 @@
+/Users/paul/coding/ShopFlow/src/Ordering.Domain/bin/Debug/net11.0/Ordering.Domain.deps.json
+/Users/paul/coding/ShopFlow/src/Ordering.Domain/bin/Debug/net11.0/Ordering.Domain.dll
+/Users/paul/coding/ShopFlow/src/Ordering.Domain/bin/Debug/net11.0/Ordering.Domain.pdb
+/Users/paul/coding/ShopFlow/src/Ordering.Domain/obj/Debug/net11.0/Ordering.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/paul/coding/ShopFlow/src/Ordering.Domain/obj/Debug/net11.0/Ordering.Domain.AssemblyInfoInputs.cache
+/Users/paul/coding/ShopFlow/src/Ordering.Domain/obj/Debug/net11.0/Ordering.Domain.AssemblyInfo.cs
+/Users/paul/coding/ShopFlow/src/Ordering.Domain/obj/Debug/net11.0/Ordering.Domain.csproj.CoreCompileInputs.cache
+/Users/paul/coding/ShopFlow/src/Ordering.Domain/obj/Debug/net11.0/Ordering.Domain.dll
+/Users/paul/coding/ShopFlow/src/Ordering.Domain/obj/Debug/net11.0/refint/Ordering.Domain.dll
+/Users/paul/coding/ShopFlow/src/Ordering.Domain/obj/Debug/net11.0/Ordering.Domain.pdb
+/Users/paul/coding/ShopFlow/src/Ordering.Domain/obj/Debug/net11.0/ref/Ordering.Domain.dll
+/Users/paul/coding/ShopFlow/src/Ordering.Domain/obj/Debug/net11.0/Ordering.5B2A0ED2.Up2Date

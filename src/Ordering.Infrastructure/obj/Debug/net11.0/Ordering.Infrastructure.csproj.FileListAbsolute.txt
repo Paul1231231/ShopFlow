@@ -1,0 +1,17 @@
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/bin/Debug/net11.0/Ordering.Infrastructure.deps.json
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/bin/Debug/net11.0/Ordering.Infrastructure.dll
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/bin/Debug/net11.0/Ordering.Infrastructure.pdb
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/bin/Debug/net11.0/Ordering.Domain.dll
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/bin/Debug/net11.0/Ordering.Domain.pdb
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/obj/Debug/net11.0/Ordering.Infrastructure.csproj.AssemblyReference.cache
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/obj/Debug/net11.0/Ordering.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/obj/Debug/net11.0/Ordering.Infrastructure.AssemblyInfoInputs.cache
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/obj/Debug/net11.0/Ordering.Infrastructure.AssemblyInfo.cs
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/obj/Debug/net11.0/Ordering.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/obj/Debug/net11.0/Ordering.7AF05425.Up2Date
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/obj/Debug/net11.0/Ordering.Infrastructure.dll
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/obj/Debug/net11.0/refint/Ordering.Infrastructure.dll
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/obj/Debug/net11.0/Ordering.Infrastructure.pdb
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/obj/Debug/net11.0/ref/Ordering.Infrastructure.dll
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/bin/Debug/net11.0/ShopFlow.Contracts.dll
+/Users/paul/coding/ShopFlow/src/Ordering.Infrastructure/bin/Debug/net11.0/ShopFlow.Contracts.pdb

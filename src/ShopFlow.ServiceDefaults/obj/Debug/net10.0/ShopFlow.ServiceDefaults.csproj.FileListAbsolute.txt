@@ -1,0 +1,13 @@
+/Users/paul/coding/ShopFlow/src/ShopFlow.ServiceDefaults/bin/Debug/net10.0/ShopFlow.ServiceDefaults.deps.json
+/Users/paul/coding/ShopFlow/src/ShopFlow.ServiceDefaults/bin/Debug/net10.0/ShopFlow.ServiceDefaults.dll
+/Users/paul/coding/ShopFlow/src/ShopFlow.ServiceDefaults/bin/Debug/net10.0/ShopFlow.ServiceDefaults.pdb
+/Users/paul/coding/ShopFlow/src/ShopFlow.ServiceDefaults/obj/Debug/net10.0/ShopFlow.ServiceDefaults.csproj.AssemblyReference.cache
+/Users/paul/coding/ShopFlow/src/ShopFlow.ServiceDefaults/obj/Debug/net10.0/ShopFlow.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+/Users/paul/coding/ShopFlow/src/ShopFlow.ServiceDefaults/obj/Debug/net10.0/ShopFlow.ServiceDefaults.AssemblyInfoInputs.cache
+/Users/paul/coding/ShopFlow/src/ShopFlow.ServiceDefaults/obj/Debug/net10.0/ShopFlow.ServiceDefaults.AssemblyInfo.cs
+/Users/paul/coding/ShopFlow/src/ShopFlow.ServiceDefaults/obj/Debug/net10.0/ShopFlow.ServiceDefaults.csproj.CoreCompileInputs.cache
+/Users/paul/coding/ShopFlow/src/ShopFlow.ServiceDefaults/obj/Debug/net10.0/ShopFlow.ServiceDefaults.dll
+/Users/paul/coding/ShopFlow/src/ShopFlow.ServiceDefaults/obj/Debug/net10.0/refint/ShopFlow.ServiceDefaults.dll
+/Users/paul/coding/ShopFlow/src/ShopFlow.ServiceDefaults/obj/Debug/net10.0/ShopFlow.ServiceDefaults.pdb
+/Users/paul/coding/ShopFlow/src/ShopFlow.ServiceDefaults/obj/Debug/net10.0/ref/ShopFlow.ServiceDefaults.dll
+/Users/paul/coding/ShopFlow/src/ShopFlow.ServiceDefaults/obj/Debug/net10.0/ShopFlow.FF4EECBB.Up2Date
